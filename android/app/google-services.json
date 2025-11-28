@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421943376564",
+    "project_id": "crud-3d70a",
+    "storage_bucket": "crud-3d70a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421943376564:android:3434a67439c135c69135e1",
+        "android_client_info": {
+          "package_name": "com.example.notez_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6hWValb-cvccod5wUOMHpnBh6cXwGPkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
